@@ -3,9 +3,9 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;background:#fff;b
 nav a{padding:6px 14px;color:#222;text-decoration:none;border-radius:4px}nav a[aria-current]{background:#24406e;color:#fff}
 main{max-width:1100px;margin:auto;padding:24px 20px}h1{font-size:28px;text-align:center;margin-bottom:24px;color:#24406e}h2{font-size:19px;margin:8px 0 2px}h3{font-size:14px;color:#555}
 p{text-align:justify;margin:8px 0}ul{padding-left:18px}a{color:#0047c2}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}article{background:#fff;border:1px solid #d5dae4;border-radius:8px;padding:16px}article img{width:52px}article a{display:inline-block;margin-top:8px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}.grid article{flex:1 1 230px}article{background:#fff;border:1px solid #d5dae4;border-radius:8px;padding:16px}article img{width:52px}article a{display:inline-block;margin-top:8px}
 .home{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center}.home img{width:320px;max-width:100%}.home div{max-width:520px;font-size:17px}
-.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px 20px}.root{grid-column:1/-1;justify-self:center;background:#24406e;color:#fff;padding:12px 28px;border-radius:30px;font-weight:bold}
+.map{display:flex;flex-wrap:wrap;justify-content:center}.branch{flex:1 1 200px}.root{width:220px;text-align:center;margin:0 calc(50% - 110px);background:#24406e;color:#fff;padding:12px 28px;border-radius:30px;font-weight:bold}
 .branch{position:relative;background:#fff;border:2px solid #24406e;border-radius:12px;padding:12px}
 .contact{text-align:center}.contact p{text-align:center}mark{background:#fff1a8}
 /* Habillage */
@@ -27,4 +27,4 @@ body{display:flex;flex-direction:column}
 main{width:100%;flex:1;display:flex;flex-direction:column;justify-content:center}
 
 /* Page Formations : deux cartes larges par ligne */
-@media (min-width:800px){.grid:has(article:nth-child(4)){grid-template-columns:1fr 1fr}.grid:has(article:nth-child(4)) img{float:right;margin-left:12px}.grid:has(article:nth-child(4)) h2{margin-top:0}}
+@media (min-width:800px){.grid:has(article:nth-child(4)) article{flex:0 0 calc(50% - 10px)}.grid:has(article:nth-child(4)) img{float:right;margin-left:12px}.grid:has(article:nth-child(4)) h2{margin-top:0}}
