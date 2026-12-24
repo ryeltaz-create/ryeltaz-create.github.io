@@ -26,5 +26,7 @@ article{border-top:5px solid #4b7be5;padding:20px}
 body{display:flex;flex-direction:column}
 main{width:100%;flex:1;display:flex;flex-direction:column;justify-content:center}
 
-/* Page Formations : deux cartes larges par ligne */
-@media (min-width:800px){.grid:has(article:nth-child(4)) article{flex:0 0 calc(50% - 10px)}.grid:has(article:nth-child(4)) img{float:right;margin-left:12px}.grid:has(article:nth-child(4)) h2{margin-top:0}}
+/* Page Formations : un bloc sous l'autre */
+.grid:has(article:nth-child(4)){flex-direction:column;align-items:center;flex-wrap:nowrap}
+.grid:has(article:nth-child(4)) article{flex:none;width:100%;max-width:640px}
+.grid:has(article:nth-child(4)) img{float:right;margin-left:12px}.grid:has(article:nth-child(4)) h2{margin-top:0}
