@@ -6,5 +6,18 @@ p{text-align:justify;margin:8px 0}ul{padding-left:18px}a{color:#0047c2}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}article{background:#fff;border:1px solid #d5dae4;border-radius:8px;padding:16px}article img{width:52px}article a{display:inline-block;margin-top:8px}
 .home{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center}.home img{width:320px;max-width:100%}.home div{max-width:520px;font-size:17px}
 .map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px 20px}.root{grid-column:1/-1;justify-self:center;background:#24406e;color:#fff;padding:12px 28px;border-radius:30px;font-weight:bold}
-.branch{position:relative;background:#fff;border:2px solid #24406e;border-radius:12px;padding:12px}.branch::before{content:"";position:absolute;bottom:100%;left:50%;height:36px;border-left:2px solid #24406e}
+.branch{position:relative;background:#fff;border:2px solid #24406e;border-radius:12px;padding:12px}
 .contact{text-align:center}.contact p{text-align:center}mark{background:#fff1a8}
+/* Habillage */
+body{background:linear-gradient(#e8eefb,#fafbfd 320px) no-repeat #fafbfd;min-height:100vh}
+nav{position:sticky;top:0;z-index:2;box-shadow:0 2px 12px #24406e14;border:0}
+nav a{border-radius:20px;transition:background .2s}nav a:not([aria-current]):hover{background:#e3e9f5}
+main{padding-top:36px}
+h1{font-size:34px;margin-bottom:32px}h1::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:#4b7be5;margin:10px auto 0}
+article,.branch,.contact,.home div{background:#fff;border:0;border-radius:16px;box-shadow:0 6px 24px #24406e17}
+article{border-top:5px solid #4b7be5;padding:20px}
+.branch{padding:0 0 18px;overflow:hidden}.branch h2{background:#24406e;color:#fff;margin:0 0 14px;padding:14px 18px;font-size:17px}
+.branch ul{list-style:none;padding:0 14px;display:flex;flex-wrap:wrap;gap:8px}.branch li{background:#e8eefb;color:#24406e;padding:5px 13px;border-radius:20px}
+.map{gap:24px 20px}.root{box-shadow:0 6px 18px #24406e40}
+.home div{padding:28px 32px}
+.contact{max-width:620px;margin:auto;padding:28px}
